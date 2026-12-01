@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "ECB euro foreign exchange reference rates (monthly averages, converted to USD base)",
   "source_url": "https://data.ecb.europa.eu/data/datasets/EXR",
-  "fetched_at": "2026-11-01T04:43:28.126Z",
+  "fetched_at": "2026-12-01T14:39:06.997Z",
   "base": "USD",
   "rates": {
     "2024-10": {
@@ -129,6 +129,11 @@
       "JPY": 157.934141,
       "EUR": 0.89273,
       "GBP": 0.752412
+    },
+    "2026-11": {
+      "JPY": 158.999974,
+      "EUR": 0.903871,
+      "GBP": 0.755019
     }
   }
 }
