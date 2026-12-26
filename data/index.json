@@ -4,9 +4,9 @@
     "name": "github-copilot-dashboard",
     "is_fork": false
   },
-  "generated_at": "2026-12-25T04:52:49.915Z",
+  "generated_at": "2026-12-26T04:50:15.711Z",
   "run": {
-    "run_id": "20261225T045249Z-8fad"
+    "run_id": "20261226T045015Z-abf8"
   },
   "data_retention_months": 60,
   "available_months": [
@@ -28,28 +28,28 @@
       "source": "metrics",
       "status": "skipped",
       "records": 0,
-      "last_attempt_at": "2026-12-25T04:52:49.921Z",
+      "last_attempt_at": "2026-12-26T04:50:15.716Z",
       "last_success_at": null
     },
     {
       "source": "seats",
       "status": "skipped",
       "records": 0,
-      "last_attempt_at": "2026-12-25T04:52:49.921Z",
+      "last_attempt_at": "2026-12-26T04:50:15.717Z",
       "last_success_at": null
     },
     {
       "source": "cost_centers",
       "status": "skipped",
       "records": 0,
-      "last_attempt_at": "2026-12-25T04:52:49.921Z",
+      "last_attempt_at": "2026-12-26T04:50:15.717Z",
       "last_success_at": null
     },
     {
       "source": "ai_credits",
       "status": "skipped",
       "records": 0,
-      "last_attempt_at": "2026-12-25T04:52:49.922Z",
+      "last_attempt_at": "2026-12-26T04:50:15.717Z",
       "last_success_at": null
     }
   ],
@@ -86,8 +86,8 @@
   },
   "issues": [
     {
-      "id": "issue_1798174369921_o4yr",
-      "timestamp": "2026-12-25T04:52:49.921Z",
+      "id": "issue_1798260615716_mz7f",
+      "timestamp": "2026-12-26T04:50:15.716Z",
       "severity": "warning",
       "category": "api_auth",
       "target": "config:copilot-metrics",
@@ -95,8 +95,8 @@
       "details": "Set COPILOT_ENTERPRISE (enterprise-wide) or COPILOT_ORGS (comma-separated org slugs) as a repository/organization Actions variable to enable live copilot metrics collection. Monthly Usage Report (CSV import) and other credential-independent features remain unaffected."
     },
     {
-      "id": "issue_1798174369921_9iid",
-      "timestamp": "2026-12-25T04:52:49.921Z",
+      "id": "issue_1798260615717_aohk",
+      "timestamp": "2026-12-26T04:50:15.717Z",
       "severity": "warning",
       "category": "api_auth",
       "target": "config:copilot-billing-seats",
