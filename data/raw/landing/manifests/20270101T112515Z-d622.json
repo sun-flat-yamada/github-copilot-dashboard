@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "run_id": "20270101T112515Z-d622",
+  "started_at": "2027-01-01T11:25:15.747Z",
+  "finished_at": "2027-01-01T11:25:15.760Z",
+  "api_version": "2026-03-10",
+  "config": {
+    "orgs": [],
+    "report_days": []
+  },
+  "entries": []
+}
