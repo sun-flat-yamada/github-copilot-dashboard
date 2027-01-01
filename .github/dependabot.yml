@@ -25,6 +25,12 @@ updates:
           - "@tailwindcss/*"
           - "postcss*"
           - "autoprefixer*"
+      other-minor-patch:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
 
   - package-ecosystem: "github-actions"
     directory: "/"
@@ -36,3 +42,7 @@ updates:
     labels:
       - "dependencies"
       - "github-actions"
+    groups:
+      actions:
+        patterns:
+          - "*"
