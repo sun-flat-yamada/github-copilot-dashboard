@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T11:25:15.761Z",
+  "generated_at": "2027-01-01T11:32:24.608Z",
   "total_issues": 2,
   "errors_count": 0,
   "warnings_count": 2,
   "issues": [
     {
-      "id": "issue_1798802715759_ez8h",
-      "timestamp": "2027-01-01T11:25:15.759Z",
+      "id": "issue_1798803144607_wsez",
+      "timestamp": "2027-01-01T11:32:24.607Z",
       "severity": "warning",
       "category": "api_auth",
       "target": "config:copilot-metrics",
@@ -14,8 +14,8 @@
       "details": "Set COPILOT_ENTERPRISE (enterprise-wide) or COPILOT_ORGS (comma-separated org slugs) as a repository/organization Actions variable to enable live copilot metrics collection. Monthly Usage Report (CSV import) and other credential-independent features remain unaffected."
     },
     {
-      "id": "issue_1798802715760_d8e1",
-      "timestamp": "2027-01-01T11:25:15.760Z",
+      "id": "issue_1798803144607_6swl",
+      "timestamp": "2027-01-01T11:32:24.607Z",
       "severity": "warning",
       "category": "api_auth",
       "target": "config:copilot-billing-seats",
